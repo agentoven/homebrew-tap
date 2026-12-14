@@ -1,8 +1,8 @@
 class Agentoven < Formula
   desc "Open-source enterprise agent control plane, A2A and MCP native"
   homepage "https://agentoven.dev"
-  url "https://github.com/agentoven/agentoven/archive/refs/tags/v0.10.1.tar.gz"
-  sha256 "7ce8cced5be1018ecb29a35f8227dd57244392241ca82e4ff4625e23c7dc6b0e"
+  url "https://github.com/agentoven/agentoven/archive/refs/tags/v0.12.0.tar.gz"
+  sha256 "46532571e6079b38aa2bbb8d6f423eef6ede76d585e47a5d0decdb2b07cd6771"
   license "Apache-2.0"
   head "https://github.com/agentoven/agentoven.git", branch: "main"
 
